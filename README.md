@@ -1,6 +1,6 @@
 # LEGO SPIKE Prime | Pybricks Learning Repository
 
-A personal learning notebook and WRO preparation toolkit for programming LEGO SPIKE Prime with Pybricks.
+A personal learning notebook for programming LEGO SPIKE Prime with Pybricks.
 
 ## Goals
 

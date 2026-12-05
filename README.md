@@ -5,7 +5,6 @@ A personal learning notebook and WRO preparation toolkit for programming LEGO SP
 ## Goals
 
 - **Learning notebook:** document experiments, concepts, debugging discoveries, and lessons learned.
-- **WRO preparation:** develop and validate movement, sensor, navigation, and mechanism routines for future robot programs.
 
 ## Repository map
 
